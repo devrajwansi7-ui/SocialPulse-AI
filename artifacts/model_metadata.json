@@ -1,0 +1,30 @@
+{
+    "project_name": "SocialPulse AI",
+    "selected_model": "XGBoost",
+    "classification_threshold": 0.54,
+    "growth_threshold": 0.28045326862574615,
+    "features": [
+        "log_views",
+        "log_likes",
+        "log_comments",
+        "log_dislikes",
+        "like_rate",
+        "comment_rate",
+        "dislike_rate",
+        "h1_view_growth",
+        "h1_like_growth",
+        "h1_comment_growth",
+        "h6_view_growth",
+        "h6_like_growth",
+        "h6_comment_growth",
+        "h1_history_available",
+        "h6_history_available",
+        "video_age_hours",
+        "hour",
+        "day_of_week",
+        "is_weekend"
+    ],
+    "forecast_horizon_hours": 24,
+    "maximum_matching_delay_hours": 2,
+    "dataset_period": "2019-04-15 to 2020-04-15"
+}
