@@ -132,7 +132,7 @@ Future improvements may include real-time data integration, additional social me
 The final project report for SocialPulse AI is included in this repository.
 It documents the business problem, project objectives, dataset, system architecture, data preparation, feature engineering, machine learning methodology, model evaluation, results, challenges, limitations and future improvements.
 
-**Project Demonstration Video:** [Video link to be added].
+**Project Demonstration Video:**(https://drive.google.com/file/d/1BPwcf10JYoWMMiEqMI2EUfJF0Cv8B72U/view?usp=sharing)].
 
 
 ## 13. Conclusion
