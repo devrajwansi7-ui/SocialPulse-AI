@@ -121,15 +121,19 @@ Future improvements may include real-time data integration, additional social me
 
 **Module:** M516 – Business Project in Big Data and AI
 
-**Student:** [Your Name]
+**Student:** [sachin]
 
-**Student ID:** [Your Student ID]
+**Student ID:** [GH1045604]
 
 **GitHub:** https://github.com/devrajwansi7-ui/SocialPulse-AI
 
-**Final Report:** To be added.
+**Final Report:** 
 
-**Demonstration Video:** To be added.
+The final project report for SocialPulse AI is included in this repository.
+It documents the business problem, project objectives, dataset, system architecture, data preparation, feature engineering, machine learning methodology, model evaluation, results, challenges, limitations and future improvements.
+
+**Project Demonstration Video:** [Video link to be added].
+
 
 ## 13. Conclusion
 
